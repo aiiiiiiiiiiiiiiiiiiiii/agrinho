@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrinho 2026 — Agro forte, futuro sustentável</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="header" id="topo">
+    <div class="header__inner">
+      <a href="#topo" class="logo">
+        <svg class="logo__icon" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 44C24 44 10 36 10 22C10 14 16 8 24 8C32 8 38 14 38 22C38 36 24 44 24 44Z" fill="var(--green-mid)"/>
+          <path d="M24 36C24 36 16 30 16 22C16 17 19 13 24 13C29 13 32 17 32 22C32 30 24 36 24 36Z" fill="var(--green-pale)"/>
+        </svg>
+        <span>Agrinho</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#sobre">O Agrinho</a>
+        <a href="#tema">Tema 2026</a>
+        <a href="#equilibrio">Equilíbrio</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#participar">Participe</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <svg viewBox="0 0 1200 500" preserveAspectRatio="none">
+        <circle cx="1000" cy="100" r="70" fill="var(--gold)" opacity="0.9"/>
+        <path d="M0,360 C200,300 400,420 600,360 C800,300 1000,400 1200,340 L1200,500 L0,500 Z" fill="var(--green-pale)"/>
+        <path d="M0,400 C220,350 420,460 650,400 C850,350 1050,440 1200,390 L1200,500 L0,500 Z" fill="var(--green-mid)" opacity="0.55"/>
+      </svg>
+    </div>
+    <div class="hero__content">
+      <p class="eyebrow">Programa Agrinho · Edição 2026</p>
+      <h1>Agro forte,<br>futuro sustentável.</h1>
+      <p class="hero__lede">Tema oficial deste ano: <strong>equilíbrio entre produção e meio ambiente</strong>. Um convite para crianças e jovens entenderem de onde vem o que chega à mesa — e como cuidar do campo enquanto ele cuida da gente.</p>
+      <div class="hero__actions">
+        <a href="#tema" class="btn btn--primary">Conhecer o tema</a>
+        <a href="#equilibrio" class="btn btn--ghost">Testar o equilíbrio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== O QUE É O AGRINHO ===== -->
+  <section class="section" id="sobre">
+    <div class="section__inner grid-2">
+      <div>
+        <p class="eyebrow">O que é</p>
+        <h2>Onde o campo entra na sala de aula</h2>
+        <p>O Agrinho é um programa socioeducativo que leva o universo rural para dentro das escolas. A cada ano, estudantes e professores recebem um tema novo para explorar em projetos, redações, desenhos e atividades práticas — sempre conectando agricultura, meio ambiente e cidadania.</p>
+        <p>No Paraná, a iniciativa é conduzida pelo Sistema Faep/Senar-PR em parceria com a Secretaria de Estado da Educação, alcançando milhares de turmas da rede pública e privada todos os anos.</p>
+      </div>
+      <ul class="fact-list">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L2 9 L5 9 L5 21 L19 21 L19 9 L22 9 Z" fill="var(--green-mid)"/></svg>
+          <div><strong>Escolas de todo o estado</strong><span>Da educação infantil ao ensino médio.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="var(--gold)"/></svg>
+          <div><strong>Tema novo a cada edição</strong><span>Sempre ligado a um desafio atual do campo.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14 C4 8 8 4 12 4 C16 4 20 8 20 14 C20 18 16 21 12 21 C8 21 4 18 4 14Z" fill="var(--sky)"/></svg>
+          <div><strong>Projetos multidisciplinares</strong><span>Texto, arte, robótica e ciência se encontram.</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== TEMA 2026 ===== -->
+  <section class="theme-banner" id="tema">
+    <div class="section__inner">
+      <p class="eyebrow eyebrow--light">Tema da edição 2026</p>
+      <p class="theme-banner__quote">“Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente”</p>
+      <p class="theme-banner__text">A proposta deste ano desafia os estudantes a pensar o agronegócio não como oposto da natureza, mas como parceiro dela: como produzir mais alimento, fibra e energia sem esgotar o solo, a água e as florestas que sustentam tudo isso.</p>
+    </div>
+  </section>
+
+  <!-- ===== BALANÇA DO EQUILÍBRIO (elemento interativo) ===== -->
+  <section class="section section--pale" id="equilibrio">
+    <div class="section__inner">
+      <p class="eyebrow">Experimente</p>
+      <h2>A balança do equilíbrio</h2>
+      <p class="section__intro">Arraste o controle e veja o que acontece quando produção e meio ambiente saem de equilíbrio — e o que muda quando ficam lado a lado.</p>
+
+      <div class="scale-widget">
+        <svg class="scale-svg" viewBox="0 0 400 260" aria-hidden="true">
+          <line x1="200" y1="40" x2="200" y2="210" stroke="var(--soil)" stroke-width="10" stroke-linecap="round"/>
+          <rect x="170" y="205" width="60" height="14" rx="4" fill="var(--soil)"/>
+          <g id="beamGroup" transform="rotate(0 200 60)">
+            <line x1="60" y1="60" x2="340" y2="60" stroke="var(--green-deep)" stroke-width="8" stroke-linecap="round"/>
+            <line x1="60" y1="60" x2="60" y2="110" stroke="var(--green-deep)" stroke-width="4"/>
+            <line x1="340" y1="60" x2="340" y2="110" stroke="var(--green-deep)" stroke-width="4"/>
+            <path d="M30,110 Q60,150 90,110 Z" fill="var(--gold)"/>
+            <path d="M310,110 Q340,150 370,110 Z" fill="var(--sky)"/>
+            <circle cx="200" cy="60" r="10" fill="var(--green-deep)"/>
+          </g>
+          <text x="60" y="170" text-anchor="middle" class="scale-label">Produção</text>
+          <text x="340" y="170" text-anchor="middle" class="scale-label">Ambiente</text>
+        </svg>
+
+        <input type="range" min="0" max="100" value="50" id="balanceSlider" class="scale-slider" aria-label="Equilíbrio entre produção e meio ambiente">
+        <p class="scale-message" id="scaleMessage">Equilíbrio perfeito! Produção e natureza caminham juntas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PILARES ===== -->
+  <section class="section" id="pilares">
+    <div class="section__inner">
+      <p class="eyebrow">Quatro pilares</p>
+      <h2>O que o tema deste ano coloca em jogo</h2>
+      <div class="cards">
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C7 7 5 11 5 14 a7 7 0 0 0 14 0 C19 11 17 7 12 2Z" fill="var(--green-mid)"/></svg>
+          <h3>Produção responsável</h3>
+          <p>Técnicas que aumentam a colheita sem aumentar o impacto: manejo do solo, irrigação eficiente e boas práticas no campo.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="var(--sky)"/></svg>
+          <h3>Água e biodiversidade</h3>
+          <p>Preservar nascentes, matas ciliares e a fauna que mantém o equilíbrio natural das lavouras e pastagens.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="var(--gold)"/></svg>
+          <h3>Energia e clima</h3>
+          <p>Entender como escolhas no campo afetam o clima — e como fontes renováveis podem mudar essa conta.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 L12 4 L20 18 Z" fill="var(--green-deep)"/></svg>
+          <h3>Cidadania rural</h3>
+          <p>Reconhecer o papel de quem produz alimento e o valor das comunidades que vivem do e para o campo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTICIPE / RODAPÉ ===== -->
+  <footer class="footer" id="participar">
+    <div class="section__inner grid-2">
+      <div>
+        <h2>Leve o Agrinho para sua turma</h2>
+        <p>Professores e estudantes podem desenvolver projetos sobre o tema 2026 em redação, artes, robótica ou ciências — cada escola encontra seu próprio caminho para falar de equilíbrio entre produção e natureza.</p>
+      </div>
+      <form class="footer__form" onsubmit="return false;">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Seu nome">
+        <label for="escola">Escola</label>
+        <input type="text" id="escola" placeholder="Nome da escola">
+        <button type="submit" class="btn btn--primary">Quero saber mais</button>
+      </form>
+    </div>
+    <p class="footer__credit">Site educativo produzido para o Projeto Agrinho 2026 · Tema: Agro forte, futuro sustentável.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
