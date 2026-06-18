@@ -11,6 +11,27 @@
 </head>
 <body>
 
+  <!-- ===== WIDGET DE ACESSIBILIDADE ===== -->
+  <div class="a11y-widget">
+    <button class="a11y-toggle" id="a11yToggle" aria-label="Abrir opções de acessibilidade" aria-expanded="false" aria-controls="a11yPanel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="4" r="2"/>
+        <path d="M5 8h14M12 8v6M8 22l4-8 4 8M9 14H6M18 14h-3"/>
+      </svg>
+    </button>
+
+    <div class="a11y-panel" id="a11yPanel" role="menu" aria-hidden="true">
+      <p class="a11y-panel__title">Acessibilidade</p>
+      <button class="a11y-btn" data-a11y="font-increase" role="menuitem">A+&nbsp; Aumentar texto</button>
+      <button class="a11y-btn" data-a11y="font-decrease" role="menuitem">A-&nbsp; Diminuir texto</button>
+      <button class="a11y-btn" data-a11y="contrast" aria-pressed="false" role="menuitemcheckbox">◐&nbsp; Alto contraste</button>
+      <button class="a11y-btn" data-a11y="underline-links" aria-pressed="false" role="menuitemcheckbox">🔗&nbsp; Sublinhar links</button>
+      <button class="a11y-btn" data-a11y="readable-font" aria-pressed="false" role="menuitemcheckbox">Aa&nbsp; Fonte legível</button>
+      <button class="a11y-btn" data-a11y="pause-motion" aria-pressed="false" role="menuitemcheckbox">⏸&nbsp; Pausar animações</button>
+      <button class="a11y-btn a11y-btn--reset" data-a11y="reset-all" role="menuitem">↺&nbsp; Restaurar tudo</button>
+    </div>
+  </div>
+
   <!-- ===== CABEÇALHO ===== -->
   <header class="header" id="topo">
     <div class="header__inner">
